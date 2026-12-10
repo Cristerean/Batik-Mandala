@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Galeri digital Cosmic Batik Mandala — eksplorasi motif batik melalui matematika dan komputasi.">
+  <title>Cosmic Batik Mandala | Galeri Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#041a16;--panel:#09251f;--panel2:#0d3028;--gold:#e5c77c;--cream:#f4ead0;--muted:#b7c5b9;--teal:#43b6a4;--line:rgba(229,199,124,.22)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(ellipse at 50% -10%,#17463b 0%,var(--bg) 48%);color:var(--cream);font-family:Manrope,Arial,sans-serif;line-height:1.7}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:5;background:rgba(4,26,22,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}.brand{font-size:.82rem;letter-spacing:.18em;color:var(--gold);font-weight:700}
+    .navlinks{display:flex;gap:22px;flex-wrap:wrap;font-size:.82rem;color:var(--muted)}.navlinks a:hover{color:var(--gold)}
+    .hero{min-height:570px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:38px;padding:72px 0 60px}
+    .eyebrow{color:var(--gold);letter-spacing:.24em;text-transform:uppercase;font-size:.72rem;font-weight:700}
+    h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.05;margin:0}
+    h1{font-size:clamp(3.3rem,7vw,6.3rem);font-weight:600;margin:18px 0}.hero p{max-width:590px;color:var(--muted);font-size:1rem}
+    .btn{display:inline-block;margin-top:20px;padding:12px 20px;border:1px solid var(--gold);color:var(--gold);letter-spacing:.06em;font-size:.8rem}
+    .hero-art{position:relative}.hero-art img{width:100%;display:block;border:1px solid var(--line);border-radius:50%;box-shadow:0 0 80px rgba(67,182,164,.12)}
+    section{padding:76px 0;border-top:1px solid var(--line)}.section-head{max-width:700px;margin-bottom:34px}.section-head h2{font-size:clamp(2.4rem,4vw,3.6rem);margin:10px 0 14px}.section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);overflow:hidden}
+    .card img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}.card-body{padding:20px}.number{color:var(--gold);font-size:.72rem;letter-spacing:.16em}.card h3{font-size:1.8rem;margin:8px 0}.card p{color:var(--muted);font-size:.9rem}
+    .tag{display:inline-block;border:1px solid var(--line);padding:5px 9px;margin:3px 4px 0 0;color:var(--gold);font-size:.7rem}
+    .math-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.math{padding:24px;background:var(--panel);border:1px solid var(--line)}.math h3{font-size:1.6rem;margin-bottom:10px}.formula{font-family:Georgia,serif;color:var(--gold);font-size:1.2rem;overflow-wrap:anywhere;padding:12px;background:#03130f;border-left:2px solid var(--teal);margin:12px 0}.math p{color:var(--muted);font-size:.9rem}
+    .feature{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}.feature-box{padding:26px;background:var(--panel);border:1px solid var(--line)}.feature-box h3{font-size:1.8rem;margin-bottom:12px}.feature-box p,.feature-box li{color:var(--muted)}
+    .steps{counter-reset:step;list-style:none;padding:0}.steps li{counter-increment:step;padding:12px 0;border-bottom:1px solid var(--line)}.steps li:before{content:"0" counter(step) "  ";color:var(--gold);font-weight:700}
+    footer{padding:30px 0;color:var(--muted);font-size:.78rem;text-align:center;border-top:1px solid var(--line)}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;min-height:auto;padding:55px 0}.hero-art{max-width:520px;margin:auto}.cards{grid-template-columns:1fr 1fr}.feature{grid-template-columns:1fr}.navlinks{gap:12px}}
+    @media(max-width:560px){.navlinks{display:none}.cards,.math-grid{grid-template-columns:1fr}.hero{padding-top:42px}section{padding:56px 0}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#home">CBM · GALERI DIGITAL</a>
+  <div class="navlinks"><a href="#galeri">Galeri</a><a href="#matematika">Matematika</a><a href="#analisis">Analisis</a><a href="#aplikasi">Aplikasi</a></div>
+</nav></div></header>
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">Eksplorasi Matematika Industri</div>
+      <h1>Cosmic Batik<br><span style="color:var(--gold)">Mandala</span></h1>
+      <p>Eksplorasi motif batik digital yang memadukan pola geometris, himpunan Julia, kurva polar, spiral, dan transformasi rotasi. Matematika digunakan sebagai dasar untuk membentuk variasi ornamen yang teratur sekaligus artistik.</p>
+      <a class="btn" href="#galeri">JELAJAHI KARYA ↓</a>
+    </div>
+    <div class="hero-art"><img src="images/cosmic-batik-original.webp" alt="Motif Cosmic Batik Original"></div>
+  </div>
+
+  <section id="galeri"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">01 / Hasil Visualisasi</div><h2>Galeri Desain</h2><p>Tiga variasi desain dikembangkan melalui perubahan parameter dan penambahan elemen matematis. Pilihannya menunjukkan bagaimana satu gagasan dasar dapat menghasilkan karakter visual yang berbeda.</p></div>
+    <div class="cards">
+      <article class="card"><img src="images/cosmic-batik-original.webp" alt="Cosmic Batik Original"><div class="card-body"><div class="number">DESAIN 01</div><h3>Cosmic Batik Original</h3><p>Desain dasar dengan susunan mandala simetris, lapisan kurva konsentris, dan ornamen gelombang yang membentuk kesan seimbang.</p><span class="tag">Julia Set</span><span class="tag">Kurva Polar</span><span class="tag">Simetri 8</span></div></article>
+      <article class="card"><img src="images/cosmic-batik-evolution.webp" alt="Cosmic Batik Evolution"><div class="card-body"><div class="number">DESAIN 02</div><h3>Cosmic Batik Evolution</h3><p>Variasi pengembangan dengan pola lebih rapat, penambahan ornamen kecil, dan struktur visual yang lebih kompleks.</p><span class="tag">Julia Set</span><span class="tag">Kurva Polar</span><span class="tag">Simetri 12</span></div></article>
+      <article class="card"><img src="images/cosmic-batik-transformation.webp" alt="Cosmic Batik Transformation"><div class="card-body"><div class="number">DESAIN 03</div><h3>Cosmic Batik Transformation</h3><p>Desain dengan elemen spiral yang direplikasi melalui rotasi sehingga membentuk ornamen melingkar di bagian luar motif.</p><span class="tag">Spiral</span><span class="tag">Rotasi</span><span class="tag">32 Ornamen</span></div></article>
+    </div>
+  </div></section>
+
+  <section id="matematika"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">02 / Dasar Teoretis</div><h2>Matematika di Balik Motif</h2><p>Model matematis berperan sebagai aturan pembentuk pola. Parameter dapat diubah untuk menghasilkan karakter visual yang berbeda.</p></div>
+    <div class="math-grid">
+      <div class="math"><h3>Himpunan Julia</h3><div class="formula">zₙ₊₁ = zₙ² + c</div><p>Bilangan kompleks diiterasikan untuk menghasilkan pola fraktal. Perubahan konstanta kompleks c memengaruhi bentuk dan sebaran detail visual.</p></div>
+      <div class="math"><h3>Kurva Polar</h3><div class="formula">r(θ) = a + b cos(mθ + φ)</div><p>Kurva polar membentuk gelombang dan kelopak mandala. Parameter a, b, m, dan φ mengatur ukuran, amplitudo, jumlah gelombang, serta pergeseran fase.</p></div>
+      <div class="math"><h3>Kurva Spiral</h3><div class="formula">r(u) = 0.018 + 0.012u</div><p>Jari-jari yang bertambah terhadap parameter u menghasilkan bentuk spiral sebagai elemen dekoratif.</p></div>
+      <div class="math"><h3>Transformasi Rotasi</h3><div class="formula">x′ = x cos α − y sin α<br>y′ = x sin α + y cos α</div><p>Rotasi menempatkan ornamen pada beberapa posisi sudut sehingga pola memiliki pengulangan teratur di sekitar pusat.</p></div>
+    </div>
+  </div></section>
+
+  <section id="analisis"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">03 / Interpretasi</div><h2>Eksplorasi dan Analisis</h2><p>Perbedaan ketiga desain muncul dari kombinasi perubahan parameter dan penambahan transformasi geometri.</p></div>
+    <div class="feature">
+      <div class="feature-box"><h3>Pengaruh Parameter</h3><ul><li>Nilai konstanta kompleks pada Julia Set memengaruhi karakter pola fraktal.</li><li>Jumlah simetri dan frekuensi kurva polar memengaruhi jumlah gelombang atau kelopak.</li><li>Penambahan ornamen dan rotasi meningkatkan kepadatan serta pengulangan motif.</li></ul></div>
+      <div class="feature-box"><h3>Perbandingan Desain</h3><ol class="steps"><li><b>Original:</b> menampilkan struktur dasar yang relatif sederhana dan seimbang.</li><li><b>Evolution:</b> menambahkan detail dan variasi ornamen sehingga tampil lebih kompleks.</li><li><b>Transformation:</b> menonjolkan pengulangan spiral melalui transformasi rotasi.</li></ol></div>
+    </div>
+  </div></section>
+
+  <section id="aplikasi"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">04 / Potensi Pemanfaatan</div><h2>Dari Model Matematika ke Produk</h2><p>Motif digital dapat menjadi tahap awal pengembangan desain sebelum diterapkan pada produk fisik.</p></div>
+    <div class="feature">
+      <div class="feature-box"><h3>Potensi Industri</h3><p>Motif dapat dikembangkan sebagai inspirasi untuk produk tekstil, kain batik kontemporer, busana, aksesori, dekorasi interior, maupun suvenir. Sebelum produksi, desain perlu disesuaikan dengan ukuran, teknik cetak atau pencantingan, bahan, dan kebutuhan pasar.</p></div>
+      <div class="feature-box"><h3>Nilai Edukatif</h3><p>Proyek ini memperlihatkan penerapan bilangan kompleks, iterasi, koordinat polar, kurva spiral, dan transformasi geometri dalam pembuatan karya visual. Peserta didik dapat mengamati hubungan antara perubahan parameter dan hasil pola.</p></div>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap">COSMIC BATIK MANDALA · Galeri digital proyek Matematika Industri</div></footer>
+</body></html>
